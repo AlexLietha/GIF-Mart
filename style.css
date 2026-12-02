@@ -39,6 +39,7 @@ h1 {
   grid-auto-columns: 300px;
   gap: 10px;
 
+  /*height: 820px;       /* two 400px rows + 10px gap */
   overflow-x: auto;
   overflow-y: hidden;
 
@@ -159,4 +160,28 @@ h1 {
 
 .removeCartItem {
   cursor: pointer;
+}
+
+#welcome_mat{
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(0, 100, 100);
+  inset: 0;
+  z-index: 9999;
+  position: fixed;
+
+}
+
+
+#welcome_mat.transition {
+  animation: welcome_mat_transition 0.5s ease-out;
+}
+
+@keyframes welcome_mat_transition {  
+	from { transform: translateX(0px) translateY(0); }
+	to   { transform: translateX(0px) translateY(-1000px); }
+}
+
+#welcome_mat.hide{
+  opacity: 0;
 }
