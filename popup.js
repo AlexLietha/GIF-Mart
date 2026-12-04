@@ -65,7 +65,10 @@ function AppendToPanel(src, original) {
 
 var checkout = document.getElementById("checkout");
 checkout.addEventListener("click", () => {
-	alert(list);
+	//alert(list);
+	
+
 });
+
 
 
