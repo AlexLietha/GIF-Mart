@@ -12,17 +12,25 @@ body {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  /*background: #111;*/
 }
 
 header {
-  flex: 0 0 10%;
   background-color: rgb(0, 100, 100);
 }
+table {
+  width:100%;
+  float: left;
+}
+h1 {
+  float: left;
+}
 
+.search {
+  float: right;
+}
 
 #window {
-	width: 100%;
+  width: 100%;
   height: 100vh;
 
   display: grid;
@@ -31,14 +39,14 @@ header {
   grid-auto-columns: 300px;
   gap: 10px;
 
-  /*height: 820px;       /* two 400px rows + 10px gap */*/
+  /*height: 820px;       /* two 400px rows + 10px gap */
   overflow-x: auto;
   overflow-y: hidden;
 
   background-image: url("Shopping Cart/background.png");
   background-repeat: repeat-x;
-	background-size: auto 100%;
-	background-position: 0 0;
+  background-size: auto 100%;
+  background-position: 0 0;
 }
 
 #window > .card {
@@ -59,30 +67,30 @@ header {
 }
 
 #shoppingCart {
-	position: fixed;
-	width: 200px;
-	height: 200px;
-	bottom: 16px;
-	left: 50%;
-	transform: translateX(-50%);  
-	z-index: 1000;
+  position: fixed;
+  width: 200px;
+  height: 200px;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);  
+  z-index: 1000;
 }
 
 #shoppingCart img {
-	display: block;
-	width: 100%;
-	height: 100%;
-	object-fit: contain;
-	/*pointer-events: none;*/
-	z-index: -1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /*pointer-events: none;*/
+  z-index: -1;
 }
 
 #shoppingCart img.shoppingCartGifCopy {
-	position: absolute;
-	width: 40px;
-	height: 40px;
-	object-fit: cover;
-	/*z-index: 1;*/
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  /*z-index: 1;*/
 }
 
 
@@ -91,8 +99,8 @@ header {
 }
 
 @keyframes cart-bounce {  
-	from { transform: translateX(-100px) translateY(0); }
-	to   { transform: translateX(-100px) translateY(-5px); }
+  from { transform: translateX(-100px) translateY(0); }
+  to   { transform: translateX(-100px) translateY(-5px); }
 }
 
 
@@ -130,11 +138,11 @@ header {
 }
 
 #cartPanel .shoppingCartGifCopy {
-	width: 200px;
-	height: 200px;
-	object-fit: cover;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
   flex: 0 0 auto;
-	/*display: block;*/
+  /*display: block;*/
 }
 
 
@@ -152,4 +160,28 @@ header {
 
 .removeCartItem {
   cursor: pointer;
+}
+
+#welcome_mat{
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(0, 100, 100);
+  inset: 0;
+  z-index: 9999;
+  position: fixed;
+
+}
+
+
+#welcome_mat.transition {
+  animation: welcome_mat_transition 0.5s ease-out;
+}
+
+@keyframes welcome_mat_transition {  
+	from { transform: translateX(0px) translateY(0); }
+	to   { transform: translateX(0px) translateY(-1000px); }
+}
+
+#welcome_mat.hide{
+  opacity: 0;
 }
