@@ -9,19 +9,19 @@
 </head>
 <body>
 
-	<header class="header">
-		<table>
-			<th>
-				<h1>GIF Mart</h1>		
-			</th>
-			<th>
-				<form class="search" role="search" onsubmit="Searchbar(event)">
-					<input id="gif-search" name="q" type="search" placeholder="Search GIFs">
-					<button type="submit">Search</button>
-				</form>
-			</th>
-		</table>
-	</header>
+
+	<div class="header">
+	  <a class="active" href="mart.html">Home</a>
+	  <a class="active" href="login.html">Log in</a>
+
+	  <div class="search">
+	    <form onsubmit="Searchbar(event)">
+	      <input type="text" placeholder="Search GIFs" name="search" id="gif-search" type="search">
+	      <button type="submit"><i class="fa fa-search">🔎</i></button>
+	    </form>
+	  </div>
+	</div>
+
 
 
 	<div id="window"></div>
