@@ -274,16 +274,51 @@ h1 {
   cursor: pointer;
 }
 
-#welcome_mat{
+#welcome_mat {
   width: 100vw;
   height: 100vh;
   background-color: #cf5c36;
   inset: 0;
   z-index: 9999;
   position: fixed;
+  flex-direction: column;
+  display: flex;
+
+}
+#welcome_mat #welcome_header{
+
+  margin: 100px auto 0; 
+  text-align: center; 
+  font-size: 3rem;
+
+}
+#welcome_mat h2{
+
+  margin: 30px auto 120px; 
+  text-align: center; 
+  font-size: 2rem;
 
 }
 
+#welcome_mat #start{
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  gap: 15px;              
+  margin-bottom: 30px;     
+}
+
+
+#welcome_mat #start button {
+  font-size: 1rem;
+  padding: 10px 60px;
+  cursor: pointer;
+}
+#welcome_mat p {
+  width: 100%;
+  margin: 8px 0;
+  text-align: center;
+}
 
 #welcome_mat.transition {
   animation: welcome_mat_transition 0.5s ease-out;
@@ -292,8 +327,4 @@ h1 {
 @keyframes welcome_mat_transition {  
   from { transform: translateX(0px) translateY(0); }
   to   { transform: translateX(0px) translateY(-1000px); }
-}
-
-#welcome_mat.hide{
-  opacity: 0;
 }
