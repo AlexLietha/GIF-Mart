@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>GIF Mart</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body class="mobile">
+	<header class="mobile-header">
+		<h1>GIF Mart</h1>
+		<form class="mobile-search" role="search" onsubmit="Searchbar(event)">
+			<input id="gif-search" name="q" type="search" placeholder="Search GIFs">
+			<button type="submit">Search</button>
+		</form>
+	</header>
+
+	<main id="window" aria-label="GIF search results"></main>
+
+    <!-- Shopping cart functional button for mobile view -->
+	<button id="shoppingCart" class="mobile-cart" type="button" aria-label="Open shopping cart">
+		<img src="Shopping Cart/vecteezy_shopping-cart-market_24095178.png" alt="" draggable="false">
+	</button>
+
+    <!-- backdrop for cart and checkout panels -->
+	<div id="backdrop" hidden>
+		<section id="cartPanel" aria-label="Your cart">
+			<button class="closePanel" type="button" aria-label="Close">×</button>
+			<h2>Your cart</h2>
+			<div id="cartItems"></div>
+			<button id="checkout" type="button">Check out</button>
+		</section>
+
+        <!-- checkout panel for mobile view -->
+		<section id="checkoutPanel" aria-label="Checkout" hidden>
+			<button class="closePanel" type="button" aria-label="Close">×</button>
+			<h2>Checkout</h2>
+			<div id="checkoutItems"></div>
+			<button id="backToCart" type="button">Back to cart</button>
+		</section>
+	</div>
+
+
+	<div id="welcome_mat">
+		<h1 id="welcome_header">Welcome to GIF Mart</h1>
+		<p>Search for GIFs, then tap one to add it to your cart.</p>
+		<button id="start" type="button">Start shopping</button>
+	</div>
+
+	<script src="env"></script>
+	<script src="search.js"></script>
+	<script src="dragdrop.js"></script>
+	<script src="popup.js"></script>
+	<script src="mobile.js"></script>
+	<script src="welcome_mat.js"></script>
+</body>
+</html>
