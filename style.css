@@ -224,7 +224,7 @@ h1 {
 
 
 
-#cartPanel {
+#cartPanel, #checkoutPanel {
   position: fixed;
   left:50%;
   top:50%;  
@@ -440,4 +440,149 @@ h1 {
 #forgot_password_form[hidden],
 #reset_confirmation[hidden] {
   display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body.mobile {
+  height: 100dvh;
+  min-height: 100%;
+  overflow: hidden;
+}
+
+.mobile-header {
+  flex: 0 0 auto;
+  padding: 8px 12px;
+  background: #efc88b;
+}
+
+.mobile-header h1 {
+  float: none;
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+.mobile-search {
+  display: flex;
+  float: none;
+  gap: 8px;
+}
+
+.mobile-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.mobile-search button,
+#cartPanel > button,
+#checkoutPanel > button,
+.checkoutItem button,
+#start {
+  min-height: 44px;
+  padding: 8px 14px;
+  font-size: 16px;
+}
+
+body.mobile #window {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: auto;
+  grid-template-columns: none;
+  grid-template-rows: repeat(2, 40vw);
+  grid-auto-flow: column;
+  grid-auto-columns: 40vw;
+  gap: 8px;
+  padding: 8px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+body.mobile #window > .card {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  margin: 0;
+  overflow: hidden;
+}
+
+body.mobile .card > img {
+  object-fit: cover;
+}
+
+body.mobile #shoppingCart {
+  display: block;
+  width: 112px;
+  height: 112px;
+  right: auto;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+body.mobile #shoppingCart img {
+  width: 100%;
+  height: 100%;
+}
+
+body.mobile #cartPanel,
+body.mobile #checkoutPanel {
+  width: calc(100vw - 24px);
+  max-height: 85vh;
+}
+
+body.mobile .checkoutItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.checkoutItem img {
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+}
+
+.checkoutItem button {
+  cursor: pointer;
+}
+
+body.mobile #welcome_mat {
+  justify-content: center;
+  padding: 24px;
+}
+
+body.mobile #welcome_mat #welcome_header {
+  margin: 0 auto 24px;
+  font-size: 2rem;
+}
+
+body.mobile #welcome_mat p {
+  line-height: 1.5;
+}
+
+body.mobile #start {
+  align-self: center;
+  margin-top: 20px;
 }
