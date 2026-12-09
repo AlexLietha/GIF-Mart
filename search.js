@@ -60,3 +60,5 @@ function ClearAllGifs() {
 		myNode.removeChild(myNode.lastChild);
 	}
 }
+
+
