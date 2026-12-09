@@ -64,6 +64,10 @@ body {
   color: white;
 }
 
+.header > a + a {
+  margin-left: 15px;
+}
+
 .header .search-container {
   float: right;
 }
@@ -327,4 +331,113 @@ h1 {
 @keyframes welcome_mat_transition {  
   from { transform: translateX(0px) translateY(0); }
   to   { transform: translateX(0px) translateY(-1000px); }
+}
+
+.main-menu-page #welcome_mat #welcome_header {
+  margin-top: auto;
+}
+
+.main-menu-page #welcome_mat #welcome_subheader {
+  margin: 30px auto 120px;
+  text-align: center;
+  font-size: 2rem;
+}
+
+#login_button,
+#start_shopping_button {
+  border: 1px solid #050517;
+  background-color: #efc88b;
+  color: #050517;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  padding: 24px;
+  background-color: #cf5c36;
+}
+
+.login-container {
+  width: min(100%, 430px);
+  padding: 36px;
+  border: 2px solid #050517;
+  border-radius: 8px;
+  background-color: #efc88b;
+  box-shadow: 0 12px 28px rgb(5 5 23 / 20%);
+}
+
+.login-container h1 {
+  float: none;
+  margin: 0 0 10px;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.login-container > p {
+  margin: 0 0 24px;
+  text-align: center;
+}
+
+.input-box {
+  margin-bottom: 18px;
+}
+
+.input-box label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #050517;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.login-btn,
+.secondary-button {
+  padding: 10px 16px;
+  border: 1px solid #050517;
+  border-radius: 4px;
+  background-color: #efc88b;
+  color: #050517;
+  font: inherit;
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  background-color: #cf5c36;
+  color: white;
+}
+
+.secondary-button {
+  display: block;
+  margin: 14px auto 0;
+}
+
+.login-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.login-actions > button {
+  flex: 1;
+}
+
+.back-link {
+  display: block;
+  margin-top: 20px;
+  text-align: center;
+  color: #050517;
+}
+
+#forgot_password_form[hidden],
+#reset_confirmation[hidden] {
+  display: none;
 }
