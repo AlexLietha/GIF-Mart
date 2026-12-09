@@ -174,7 +174,7 @@ h1 {
   background: #cab;
   flex: 0 0 auto;
   border: 0;
-  
+
   box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px; 
 }
 
@@ -232,6 +232,8 @@ h1 {
   left:50%;
   top:50%;  
   transform: translate(-50%, -50%);
+  background-color: #efc88b;
+
 
   z-index: 2000;
   width: 400px;
@@ -588,4 +590,22 @@ body.mobile #welcome_mat p {
 body.mobile #start {
   align-self: center;
   margin-top: 20px;
+}
+
+
+
+
+
+button {
+  background-color: #cf5c36;
+  /*padding: 0;*/
+  border: none;
+  color:white;
+  padding: 10px;
+  margin: 10px;
+}
+
+#cartPanel, #checkoutPanel {
+  background-color: #efc88b;
+
 }
